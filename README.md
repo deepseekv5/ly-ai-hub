@@ -10,6 +10,7 @@
 ├── index.html            首页:定位 · 指标带 · 精选项目与研究
 ├── projects.html         项目:巨天agent / 影片引擎 / jtcode / 安全网关 / 文档体系
 ├── research.html         研究索引(5 篇)
+├── legal.html            协议:MIT / 隐私 / 免责(gen-legal-site 单源生成)
 ├── research/
 │   ├── p1-zero-trust-gateway.html      同宿主零信任网关(6/6 攻击实测拦截)
 │   ├── p2-escape-first-rendering.html  转义优先渲染管道(3 渲染面审计)
